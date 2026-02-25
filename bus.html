@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MVV Abfahrtsmonitor</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f4f7;
+        }
+        h1 {
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .monitor-box {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<h1>MVV Live Abfahrten</h1>
+
+<div class="container">
+    <div class="monitor-box">
+        <div class="mvv-departure-monitor"
+        monitor-configuration="eyJsYW5ndWFnZSI6eyJkZXBhcnR1cmUiOiJBYmZhaHJ0IiwidHJhaW5TdG9wcyI6IkhhbHRlc3RlbGxlbiIsImRpcmVjdGlvbiI6IlJpY2h0dW5nIiwiZm9vdGVyTm90ZSI6IqkgQ29weXJpZ2h0IiwiZm9vdGVyVGV4dCI6IldlaXRlcmUgRmFocnBsYW5hdXNr/G5mdGUgdW50ZXIgd3d3Lm12di1hdXNrdW5mdC5kZSBvZGVyIG1pdCBkZXIgTVZWLUFwcCIsImhlYWRlclRleHQiOiJBYmZhaHJ0ZW4gZvxyIGhldXRlLCAiLCJsYW5ndWFnZSI6ImRlIiwibGluZSI6IkxpbmllIiwibGl2ZSI6IkxpdmUiLCJzdG9wIjoiSGFsdGVzdGVsbGUiLCJ0cmFjayI6IkdsZWlzIn0sImlzRnVsbHNjcmVlbiI6ZmFsc2UsInN0YXRpb25zIjpbeyJzdGF0aW9uIjp7InVzYWdlIjoic2YiLCJ0eXBlIjoiYW55IiwibmFtZSI6Ik38bmNoZW4sIEZyaWVkaG9mIE9iZXJtZW56aW5nIiwic3RhdGVsZXNzIjoiOTEwMDE4MDUiLCJhbnlUeXBlIjoic3RvcCIsInNvcnQiOiIyIiwicXVhbGl0eSI6IjI2NSIsImJlc3QiOiIxIiwib2JqZWN0IjoiRnJpZWRob2YgT2Jlcm1lbnppbmciLCJtYWluTG9jIjoiTfxuY2hlbiIsIm1vZGVzIjoiNSIsInJlZiI6eyJpZCI6IjkxMDAxODA1IiwiZ2lkIjoiZGU6MDkxNjI6MTgwNSIsIm9tYyI6IjkxNjIwMDAiLCJwbGFjZUlEIjoiMSIsInBsYWNlIjoiTfxuY2hlbiIsImNvb3JkcyI6IjEyNzQzODYuMDAwMDAsNTg2NTc0OC4wMDAwMCJ9LCJpZCI6ImRlOjA5MTYyOjE4MDUifSwibGluZXMiOlt7Im51bWJlciI6IjU2Iiwic3ltYm9sIjoiMjQwNTYuc3ZnIiwiZGlyZWN0aW9uIjoiRvxyc3RlbnJpZWQgV2VzdCIsInN0YXRlbGVzcyI6InN3bTowMzA1NjpHOkg6MDE2IiwibmFtZSI6Ik1ldHJvQnVzIn0seyJudW1iZXIiOiI1Ni","..."></div>
+    </div>
+</div>
+
+<script type="text/javascript" src="https://www.mvv-muenchen.de/typo3conf/ext/sn_mvv_efa/Resources/Public/mvv-monitor/mvv-monitor.min.js"></script>
+
+</body>
+</html>
